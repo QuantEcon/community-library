@@ -1,0 +1,25 @@
+# The form for feedback on the library. A link can fill it in, by the ids of its fields:
+#   https://github.com/QuantEcon/community-library/issues/new?template=feedback.yml&title=<title>&message=<text>&page=<address>
+# Keep the ids (message, page) as they are: links depend on them.
+name: Feedback
+description: A question, something to correct, a number that differs, or a suggestion.
+title: "Feedback: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. Your message will be public, and everybody can take part in the discussion. Please leave out email addresses.
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+      description: One question or one point in each message. For a number that differs, say what you ran and what you got.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where did you see it?
+      description: The web address of the page, or the name of the model, the solution or the file. You can leave this empty.
+    validations:
+      required: false
